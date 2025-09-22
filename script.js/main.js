@@ -16,7 +16,7 @@ console.log ("cliente; " + nombre + " " + apellido);
 function pedirTurno(horario, dia) {
 contadorTurnos++;
 listaTurnos.push ({numero: contadorTurnos, horario: horario, dia: dia});
-alert ("Tu turno es el numero " + contadorTurnos + "para el " + dia + "a las " + horario);
+alert ("Tu turno es el numero " + contadorTurnos + " para el " + dia + " a las " + horario);
 
 }
 
