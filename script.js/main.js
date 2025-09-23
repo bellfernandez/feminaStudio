@@ -40,7 +40,7 @@ function pedirTurno(horario, dia) {
 
 function servicio(tipo) {
     servicios.push(tipo);
-    console.log ("El servicio a realizar es: " + tipo)
+    console.log("El servicio a realizar es: " + tipo)
 
 }
 
@@ -59,7 +59,7 @@ function proximoTurno() {
 function atenderTurno() {
     if (nombres.length > 0) {
        
-        console.log ("Turno atendido: N° " + contadorTurnos +  " → " + nombres[0] + " " + apellidos[0] + " el dia " + dias[0] + " a las " + horarios[0] + "para realizar " + servicios[0]);
+        console.log("Turno atendido: N° " + contadorTurnos +  " → " + nombres[0] + " " + apellidos[0] + " el dia " + dias[0] + " a las " + horarios[0] + "para realizar " + servicios[0]);
     
     //eliminar el primer lugar de todos los array
     nombres.shift();
@@ -70,7 +70,7 @@ function atenderTurno() {
     contadorTurnos--;
     
     } else {
-        console.log ("No hay turnos por atender.")
+        console.log("No hay turnos por atender.")
     }
 }
 
